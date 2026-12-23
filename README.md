@@ -202,6 +202,6 @@ Rentalis is maintained as an open-source project.
 
 ## Links
 
-* CCARRL-1.0: [LICENSE](/LICENSE.md)
+* CCARRL-1.0: [LICENSE](/LICENSE)
 * Qt Licensing: https://doc.qt.io/qt-6/licensing.html
 
