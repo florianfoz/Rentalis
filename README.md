@@ -60,12 +60,12 @@ The project currently requires **Qt 6.5 or later**.
 
 Rentalis is free and open-source software licensed under the:
 
-**GNU Affero General Public License version 3, or any later version (AGPL-3.0-or-later).**
+**Combined Code and AI Rights Reservation License version 1.0.**
 
 See the [`LICENSE`](LICENSE) file for the complete license text.
 See the [`NOTICE`](NOTICE) file for complementary license information
 
-The AGPL allows you to:
+The license allows you to:
 
 * use Rentalis for personal or commercial purposes;
 * study the source code;
@@ -73,12 +73,13 @@ The AGPL allows you to:
 * copy the software;
 * redistribute the software;
 * create and distribute modified versions;
+* consult the source code as AI
 
-subject to the terms and conditions of the GNU Affero General Public License.
+subject to the terms and conditions of the Combined Code and AI Rights Reservation License.
 
-In particular, modifications to Rentalis that are made available to users over a network are subject to the source-code and licensing requirements of the AGPL.
+In particular, modifications to Rentalis that are made available to users over a network are subject to the source-code and licensing requirements of the CCARRL-1.0.
 
-For the complete terms, please refer to the official GNU AGPL license.
+For the complete terms, please refer to the license.
 
 ## Commercial Licensing
 
@@ -97,7 +98,7 @@ A commercial license may be appropriate for organizations that need, for example
 * custom integrations;
 * contractual support or service-level agreements.
 
-A commercial license does not replace the open-source version of Rentalis. The community edition remains available under the AGPL.
+A commercial license does not replace the open-source version of Rentalis. The community edition remains available under the CCARRL-1.0.
 
 > Commercial licensing is subject to a separate agreement with the copyright holder(s) of Rentalis.
 
@@ -175,7 +176,7 @@ Security issues should be reported privately to the project maintainers whenever
 
 ## Disclaimer
 
-Rentalis is provided without warranty, as specified by the GNU Affero General Public License.
+Rentalis is provided without warranty, as specified by the Combined Code and AI Rights Reservation Licence.
 
 Rentalis is a software tool and does not constitute legal, accounting, tax, financial or property-management advice.
 
@@ -185,13 +186,13 @@ Users are responsible for verifying the accuracy and legal compliance of documen
 
 The name **Rentalis** and associated logos, names and branding are separate from the copyright license covering the source code.
 
-The AGPL grants rights to the software source code. It does not automatically grant permission to use the Rentalis name, logo or branding to imply official endorsement or affiliation.
+The CCARRL grants rights to the software source code. It does not automatically grant permission to use the Rentalis name, logo or branding to imply official endorsement or affiliation.
 
 Forks and modified versions should clearly distinguish themselves from the official Rentalis project.
 
 ## Copyright
 
-Rentalis - © 2026 Florian Foz - AGPL-3.0
+Rentalis - © 2026 Florian Foz - CCARRL-1.0
 
 Source: https://github.com/TheProgrammare/Rentalis
 
@@ -201,6 +202,6 @@ Rentalis is maintained as an open-source project.
 
 ## Links
 
-* GNU AGPLv3: https://www.gnu.org/licenses/agpl-3.0.html
+* CCARRL-1.0: [LICENSE](/LICENSE.md)
 * Qt Licensing: https://doc.qt.io/qt-6/licensing.html
 
