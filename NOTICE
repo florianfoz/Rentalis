@@ -1,14 +1,17 @@
 # Rentalis — NOTICE
 
-Rentalis - © 2026 Florian Foz - AGPL-3.0
+Rentalis - © 2026 Florian Foz - CCARRL-1.0
 
 Source: https://github.com/TheProgrammare/Rentalis
 
 The Rentalis name, logo, wordmark and associated branding are separate from the source-code license and are reserved.
 
-Rentalis is distributed under the **GNU Affero General Public License, Version 3 (AGPL-3.0)**.
+This file is licensed under CCARRL 1.0.
+You may use, modify and redistribute it under the terms of
+the CCARRL 1.0 licence provided with this project.
 
-The source code of this project is licensed under the terms of the GNU AGPLv3. A copy of the license is available in the `LICENSE` file at the root of this repository.
+Certain AI-related uses are reserved under Part II of CCARRL 1.0.
+The licence text and project notice are available at: [LICENSE](/LICENSE.md)
 
 ## Project Identity
 
@@ -32,7 +35,7 @@ For commercial licensing arrangements or uses that require permissions beyond th
 
 ## Official Rentalis Project
 
-This repository contains the official Rentalis project maintained by Foz Florian (TheProgrammare).
+This repository contains the official Rentalis project maintained by Foz Florian.
 
 A fork, derivative work, hosted service, packaged distribution, or commercial offering using Rentalis source code is not necessarily affiliated with or endorsed by the official Rentalis project.
 
@@ -52,13 +55,15 @@ Those components remain subject to their respective licenses and terms. Nothing 
 
 Where applicable, third-party copyright and license notices are provided with the corresponding component or dependency.
 
+The CCARRL-1.0 license dosen't concern any Qt technology and creation who remains under their respective license.
+
 ## No Endorsement
 
 Unless explicitly stated otherwise, use of the Rentalis name, logos, icons, or other branding does not imply endorsement, sponsorship, or affiliation with the Rentalis project or TheProgrammare.
 
 ## Disclaimer
 
-Rentalis is provided as open-source software under the GNU AGPLv3.
+Rentalis is provided as open-source software under the CCARRL-1.0.
 
 The software may be under active development and may contain defects, incomplete features, or breaking changes.
 
